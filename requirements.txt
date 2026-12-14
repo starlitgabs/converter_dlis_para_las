@@ -1,0 +1,5 @@
+dlisio>=1.0.4
+lasio>=0.32
+numpy>=2.0.0
+pint>=0.24.0
+questionary>=2.1.0

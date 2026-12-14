@@ -1,0 +1,12 @@
+# Dados brutos e saídas geradas
+*.dlis
+*.csv
+las_output/
+csv_output/
+
+# Cache e arquivos temporários Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
